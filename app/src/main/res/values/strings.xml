@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Labwork2</string>
+
+    <!-- Add these two lines -->
+    <string name="search_hint">Search places...</string>
+    <string name="center_map">Center map</string>
+</resources>
